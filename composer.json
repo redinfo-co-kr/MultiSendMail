@@ -1,0 +1,27 @@
+{
+    "name": "redinfo/multi-send-mail",
+    "description": "PHP SMTP / mail() 멀티 메일 발송 라이브러리 (첨부파일, CC/BCC, 비동기 소켓 발송 지원)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["mail", "smtp", "email", "php-mail", "async"],
+    "homepage": "https://www.redinfo.co.kr",
+    "authors": [
+        {
+            "name": "R BLOG",
+            "email": "lcy@redinfo.co.kr",
+            "homepage": "https://www.redinfo.co.kr"
+        }
+    ],
+    "support": {
+        "docs": "https://www.redinfo.co.kr/post/view/116"
+    },
+    "require": {
+        "php": ">=7.1",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "multiSendMail\\": ""
+        }
+    }
+}

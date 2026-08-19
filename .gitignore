@@ -1,0 +1,12 @@
+# Composer
+/vendor/
+composer.lock
+
+# 로컬 테스트/개인 자격증명이 섞인 예제 사본
+examples/*.local.php
+.env
+
+# OS/에디터
+.DS_Store
+Thumbs.db
+*.log
